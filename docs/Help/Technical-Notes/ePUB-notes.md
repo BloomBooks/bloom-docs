@@ -1,6 +1,6 @@
 ---
 title: Limitations of ePUB Readers
-sidebar_position: 4
+sidebar_position: 5
 slug: /ePUB-notes
 keywords: [ePUB, publish, ebook]
 ---

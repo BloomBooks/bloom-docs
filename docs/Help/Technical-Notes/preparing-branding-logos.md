@@ -1,6 +1,6 @@
 ---
 title: Preparing Branding Logos
-sidebar_position: 9
+sidebar_position: 10
 slug: /preparing-branding-logos
 keywords: [branding, enterprise, logos]
 ---
