@@ -14,7 +14,7 @@ The **Art of Reading** is a collection of black and white line drawings from SI
 
 ## Install the Art of Reading on Windows {/* #c1942ce626de4f59ab1e407ac924098f */}
 
-1. Download [ArtOfReading-Free-Setup3.3.exe](https://s3.amazonaws.com/bloomlibrary.org/ArtOfReading/ArtOfReading-Free-Setup3.3.exe).
+1. Download [ArtOfReading-Free-Setup3.3.exe](https://bloomlibrary.org/ArtOfReading/ArtOfReading-Free-Setup3.3.exe).
 
 	:::note
 	

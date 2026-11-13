@@ -64,6 +64,12 @@ Bloom now does a much better job with black-and-white line art. It will automati
 ![](./release-notes-6-5.3d84bb19-df12-80d3-aa2a-e1dff01ed12e.png)
 
 
+Bloom also does a better job of making the background of line art transparent. Gray shading now becomes a lighter shade of the page color, instead of pale patches next to solid gray. The gray paper of a scanned drawing now disappears too. The row labeled "6.5 Final" is this release:
+
+
+![](./release-notes-6-5.4104bb19-df12-8113-bdf1-c1ea0cde4134.jpg)
+
+
 ## Easier Image Credits {/* #6b75c87ed79d46548cbac8f952f15694 */}
 
 
