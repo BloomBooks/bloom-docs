@@ -149,7 +149,9 @@ const config = {
         contextualSearch: false,
         searchParameters: {},
         askAi: {
-          assistantId: "BrDlTKUo3zcu", // this is the gemini 2.5 flash lite on
+          // The "Bloom Docs Ask AI" agent in Algolia's Agent Studio (Gemini 2.5 Flash Lite through
+          // OpenRouter). src/theme/SearchBar adds the `agentStudio: true` that DocSearch needs for it.
+          assistantId: "79a25e37-5faa-4d23-8035-0cb324a7003a",
           indexName: "bloom-markdown",
           apiKey: "757ac6eee61ab3ec243a43510136269b",
           appId: "FI2OI4JBTP",
