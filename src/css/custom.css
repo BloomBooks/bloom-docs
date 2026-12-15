@@ -115,9 +115,10 @@ details summary {
   --docsearch-searchbox-focus-background: #fff;
   --docsearch-searchbox-shadow: inset 0 0 0 2px var(--docsearch-primary-color);
 
-  /* Modal */
-  --docsearch-modal-width: 560px;
-  --docsearch-modal-height: 600px;
+  /* Modal: the results area is 70% of the window's height, and 90dvh replaces @docsearch/css's
+     600px cap on it. Phones get DocSearch's full-screen modal, which ignores both. */
+  --docsearch-modal-variable-height: 70dvh;
+  --docsearch-modal-height: 90dvh;
   --docsearch-modal-background: #f5f6f7;
   --docsearch-modal-shadow: inset 1px 1px 0 0 hsla(0, 0%, 100%, 0.5),
     0 3px 8px 0 #555a64;
