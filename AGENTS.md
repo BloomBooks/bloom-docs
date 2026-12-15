@@ -22,6 +22,3 @@ curl localhost:3000  # isBackground: false (will never execute - terminal is bus
 # Troubleshooting
 
 Use yarn start to run docusaurus server, and chrome-devtools mcp to look at pages.
-
-
-```
