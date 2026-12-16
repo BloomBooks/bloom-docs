@@ -61,7 +61,7 @@ Thanks!
 ## Base URL {/* #75d673fae90e489ca8c85599a003b669 */}
 
 
-[`https://api.bloomlibrary.org/v1/opds`](https://api.bloomlibrary.org/v1/opds?organizeby=language&key=rev79_app%40sil.org%3AkCaAHOBD2r&minimalnavlinks=true)
+[`https://api.bloomlibrary.org/v1/opds`](https://api.bloomlibrary.org/v1/opds)
 
 
 ## Queries {/* #15c0daf6f1bc40cabee98891b9d6cfbc */}
@@ -88,7 +88,7 @@ The following parameters are our additions the OPDS spec:
 `ref`: string, optional. The referrer tag, used internally for recording who is doing the query
 
 
-`tag`: string, optional. Limit search to books with this tag. Example `tag=`[`bookshelf:LZB-OtherLang-Afrikaans`](https://api.bloomlibrary.org/v1/opds?key=fraser_bennett%40sil-lead.org%3AoxYccdqoM4&tag=bookshelf%3ALZB-OtherLang-Afrikaans)
+`tag`: string, optional. Limit search to books with this tag. Example `tag=bookshelf:LZB-OtherLang-Afrikaans`
 
 
 `organizeby`:  string, optional. If defined, the only option is “language”.

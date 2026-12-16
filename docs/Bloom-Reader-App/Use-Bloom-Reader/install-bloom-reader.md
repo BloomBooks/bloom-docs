@@ -103,5 +103,5 @@ If your device is Android 4.4 or earlier, you will need to download a separate A
 
 **Steps to install on Android 4.4 or earlier:**
 
-1. Download the [Bloom Reader 1.4.1](https://s3.amazonaws.com/bloomlibrary.org/bloomReader/apks/release/1.4/BloomReader1.4.apk) APK file.
+1. Download the [Bloom Reader 1.4.1](https://bloomlibrary.org/bloomReader/apks/release/1.4/BloomReader1.4.apk) APK file.
 2. Follow the steps to install an [APK file](/install-bloom-reader#c0b1abd006514883bc7707385a21b20b).

@@ -6,6 +6,32 @@ slug: /troubleshooting-file-access
 
 
 
+## Bloom 6.6 and Later {/* #a7c115231ee44e33828803c086743796 */}
+
+
+Starting with Bloom 6.6, Bloom checks that it can create, change, rename and delete files in a collection's folder. It does this a few seconds after the collection opens. If Windows refuses, a yellow message appears at the bottom right of the window: `Windows is not letting Bloom change files in this collection.` Click the message to see more about the problem, and then click `How to troubleshoot file updating errors` to come to this page.
+
+
+The usual cause is antivirus software that protects folders. For example:
+
+- **Avast "Ransomware Shield"**, or a similar feature in another antivirus program. Tell the program that you trust Bloom, or remove your Bloom folder (normally Documents/Bloom) from its protected folders.
+- **Windows Security "Controlled folder access"**. See [Unblock Bloom from Windows Controlled Folder Access](/windows-controlled-folder-access)
+
+Bloom shows the message each time you open the collection, until the problem is fixed.
+
+
+Bloom 6.6 also keeps working when it is not allowed to delete a file that a book no longer uses. Earlier versions could refuse to open that book.
+
+
+:::note
+
+If you use Bloom 6.5 or earlier, the rest of this page is for you.
+
+:::
+
+
+
+
 Some users regularly run into an error in which something is preventing Bloom from updating some image files. 
 
 
