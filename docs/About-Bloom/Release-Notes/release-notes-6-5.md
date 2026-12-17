@@ -22,7 +22,13 @@ Bloom now lets you use AI to work with images.  You can upgrade or localize the 
 We currently offer 15 tools, starting with the simple “Improve Quality”:
 
 
-![](./release-notes-6-5.3f24bb19-df12-8003-b84a-e5d061e47929.png)
+![](./release-notes-6-5.4394bb19-df12-8154-afe7-cc1d982352f5.png)
+
+
+Use “How Much to Do” to choose how far Improve Quality goes. “Just sharpen” makes the picture larger and sharper and changes nothing else. “Sharpen and clean up” also removes the specks, stains, yellowed paper and blur that printing or scanning added. “Recreate” draws the picture again in the same style, which helps with very rough or tiny pictures; check faces and small details afterward.
+
+
+![](./release-notes-6-5.4394bb19-df12-810c-b834-d2751c8a179b.png)
 
 
 With the Change Text tool, you can finally translate even fancy text on covers:
@@ -35,6 +41,9 @@ When creating new images or editing old ones, Bloom offers a number of styles to
 
 
 ![](./release-notes-6-5.3f24bb19-df12-8003-ac96-ce5e204dd34d.png)
+
+
+If your book will be printed on an ordinary black-and-white printer or photocopier, the “Black & White for Printing” style redraws a colored picture as black ink on white paper, with hatching in place of shading.
 
 
 You can also provide “reference images” which can be photos or drawings from the local community. The image generate will use these to help make the people and things in your images look familiar.
