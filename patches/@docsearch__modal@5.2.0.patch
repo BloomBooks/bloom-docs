@@ -1,0 +1,26 @@
+diff --git a/dist/esm/askai.js b/dist/esm/askai.js
+index c550878d15eca4b369d9efffaa0bdcf20cd4318f..09e50db16d5d4c8fbf540d56af2faec2719f9fbd 100644
+--- a/dist/esm/askai.js
++++ b/dist/esm/askai.js
+@@ -15,7 +15,7 @@ function DocSearchAskAiModal(props) {
+ 		var _props$portalContaine;
+ 		return (_props$portalContaine = props.portalContainer) !== null && _props$portalContaine !== void 0 ? _props$portalContaine : document.body;
+ 	}, [props.portalContainer]);
+-	const initialScroll = React.useMemo(() => window.scrollY, []);
++	const initialScroll = React.useMemo(() => window.scrollY, [isModalActive]);
+ 	React.useEffect(() => {
+ 		registerView("modal");
+ 	}, [registerView]);
+diff --git a/dist/esm/modal.js b/dist/esm/modal.js
+index b729d9f9066e3ff394676b41517e0c8cadae32a4..3ba8dfe3c32d4e076d7bdebbba42871d9fe413ee 100644
+--- a/dist/esm/modal.js
++++ b/dist/esm/modal.js
+@@ -15,7 +15,7 @@ function DocSearchModal(props) {
+ 		var _props$portalContaine;
+ 		return (_props$portalContaine = props.portalContainer) !== null && _props$portalContaine !== void 0 ? _props$portalContaine : document.body;
+ 	}, [props.portalContainer]);
+-	const initialScroll = React.useMemo(() => window.scrollY, []);
++	const initialScroll = React.useMemo(() => window.scrollY, [isModalActive]);
+ 	React.useEffect(() => {
+ 		registerView("modal");
+ 	}, [registerView]);
