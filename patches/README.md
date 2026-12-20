@@ -4,7 +4,7 @@ This directory contains patches for npm packages that are automatically applied 
 
 ## @docusaurus/utils
 
-**File**: `@docusaurus__utils@3.10.1.patch`
+**File**: `@docusaurus__utils@3.10.2.patch`
 
 **Purpose**:
 1. Forces Docusaurus' markdown image `urlLoaderLimit` to `0`, so markdown images are emitted as regular asset files instead of inline `data:image` blobs.

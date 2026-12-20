@@ -95,11 +95,11 @@ details summary {
   }
 }
 
-/* DocSearch V4 Styling to match site theme.
-   Use :root:root (and :root[data-theme="dark"] below) instead of a plain
-   :root / [data-theme="dark"] so these overrides out-specify @docsearch/css,
-   whose own variables are injected lazily (after custom.css) and, for dark
-   mode, via the higher-specificity html[data-theme=dark] selector. */
+/* DocSearch styling to match site theme.
+   DocSearch's own stylesheet is injected lazily (after custom.css) and sets these
+   variables on :root and, for dark mode, on :root[data-theme=dark]. So these
+   overrides use :root:root and :root:root[data-theme="dark"] (below), one
+   pseudo-class more specific than DocSearch's selectors, to win whatever the order. */
 :root:root {
   /* Primary colors - using site's red theme */
   --docsearch-primary-color: #d65649;
@@ -175,7 +175,7 @@ a[target="_blank"]::after {
   content: none;
 }
 
-:root[data-theme="dark"] {
+:root:root[data-theme="dark"] {
   /* Dark theme colors */
   --docsearch-primary-color: #d65649;
   --docsearch-text-color: #f5f6f7;

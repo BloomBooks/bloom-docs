@@ -34,6 +34,9 @@ const config = {
 
   plugins: ["@docusaurus/plugin-ideal-image"],
 
+  // DocSearch 5 (keyword search and Ask AI), configured in themeConfig.docsearch.
+  themes: ["@docsearch/docusaurus-adapter"],
+
   presets: [
     [
       "classic",
@@ -140,21 +143,21 @@ const config = {
         theme: lightCodeTheme,
         darkTheme: darkCodeTheme,
       },
-      algolia: {
+      // Read by the @docsearch/docusaurus-adapter theme above. The classic preset adds its own
+      // DocSearch 4 search only when themeConfig has an `algolia` key, and the adapter refuses
+      // to start when it has one, so the configuration stays under `docsearch`.
+      docsearch: {
         appId: "FI2OI4JBTP",
         apiKey: "757ac6eee61ab3ec243a43510136269b",
-        indexName: "bloom",
+        indices: [{ name: "bloom" }],
         // contextualSearch "ensures that search results are relevant to the current language and version".
         // Disabled: because it gives 0 results. Maybe something isn't set up right on Algolia's side. TODO: see https://docusaurus.io/docs/search#algolia-no-search-results
         contextualSearch: false,
-        searchParameters: {},
         askAi: {
           // The "Bloom Docs Ask AI" agent in Algolia's Agent Studio (Gemini 2.5 Flash Lite through
-          // OpenRouter). src/theme/SearchBar adds the `agentStudio: true` that DocSearch needs for it.
-          assistantId: "79a25e37-5faa-4d23-8035-0cb324a7003a",
-          indexName: "bloom-markdown",
-          apiKey: "757ac6eee61ab3ec243a43510136269b",
-          appId: "FI2OI4JBTP",
+          // OpenRouter). It searches the bloom-markdown index, not the keyword search's index.
+          agentId: "79a25e37-5faa-4d23-8035-0cb324a7003a",
+          indices: ["bloom-markdown"],
         },
       },
     }),
