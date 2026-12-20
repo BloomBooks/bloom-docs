@@ -27,4 +27,5 @@ savePrefix: ''
 
 # Apply local patches to specific dependency versions.
 patchedDependencies:
-  "@docusaurus/utils@3.10.1": patches/@docusaurus__utils@3.10.1.patch
+  "@docsearch/modal@5.2.0": patches/@docsearch__modal@5.2.0.patch
+  "@docusaurus/utils@3.10.2": patches/@docusaurus__utils@3.10.2.patch
